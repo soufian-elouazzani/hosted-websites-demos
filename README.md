@@ -25,3 +25,5 @@ Salone is developed by Team HTML Codex.
 - Design and Code is Copyright &copy; [HTML Codex](https://htmlcodex.com/).
 - Licensed cover under [MIT]
 - Distributed by [ThemeWagon](https://themewagon.com)
+
+test
