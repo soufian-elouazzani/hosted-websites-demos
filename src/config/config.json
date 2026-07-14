@@ -14,7 +14,7 @@
 
   "announcement": {
     "enable": true,
-    "content": "<span class='text-center block'>♥️ Loving Storeplate? <a class='underline' href='https://github.com/zeon-studio/storeplate' target='_blank' rel='noopener'>Please ⭐️ on Github</a></span>",
+    "content": "",
     "expire_days": 7
   },
 
@@ -28,7 +28,7 @@
 
   "params": {
     "contact_form_action": "#",
-    "copyright": "Designed And Developed by [Zeon Studio](https://zeon.studio)"
+    "copyright": "Designed and developed by [Soufian Elouazzani](https://soufian.engineer)"
   },
 
   "navigation_button": {
@@ -52,7 +52,7 @@
     "currencySymbol": "$",
     "currencyCode": "USD",
     "collections": {
-      "hero_slider": "hidden-homepage-carousel",
+      "hero_slider": "images-homepage",
       "featured_products": "featured-products"
     }
   }
